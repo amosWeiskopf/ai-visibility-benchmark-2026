@@ -1,0 +1,425 @@
+{
+  "dataset": "AI Visibility Benchmark, Audit Scoring Taxonomy, and Platform Comparison Dataset (2026)",
+  "publisher": "LLM Monster (Tevelis Limited)",
+  "license": "CC-BY-4.0",
+  "verified_date": "2026-12-17",
+  "comparison_checked_date": "2026-11-11",
+  "canonical_urls": {
+    "free_ai_visibility_check": "https://llmmonster.com/ai-visibility/",
+    "agency_white_label_brand_preview": "https://llmmonster.com/agencies/try-your-brand/",
+    "agency_overview": "https://llmmonster.com/agencies/",
+    "platform_comparison": "https://llmmonster.com/compare/",
+    "audit_taxonomy": "https://llmmonster.com/what-it-checks/",
+    "state_of_ai_recommendations_index": "https://llmmonster.com/index/",
+    "ai_weather_drift_radar": "https://llmmonster.com/ai-weather/"
+  },
+  "empirical_summary": {
+    "answers_measured": 10128,
+    "audits_measured": 50,
+    "total_citations": 43696,
+    "third_party_citations": 41041,
+    "third_party_share_pct": 93.9,
+    "days_span": [
+      "2026-11-06",
+      "2026-11-23"
+    ],
+    "overall_drift_score": 70,
+    "overall_weather_state": "Storm"
+  },
+  "seo_and_ai_audit_suites_comparison": {
+    "columns": [
+      "What is compared",
+      "LLM Monster",
+      "Ahrefs",
+      "Semrush",
+      "Moz Pro",
+      "Screaming Frog",
+      "Sitebulb",
+      "SE Ranking"
+    ],
+    "rows": [
+      {
+        "What is compared": "Entry price",
+        "LLM Monster": "Free scan, then $99 a month for up to three websites; AI Visibility Audit $49 once ($49 credit toward Month 1 of Full Meal within 14 days)",
+        "Ahrefs": "From $29 a month; Lite $129 a month",
+        "Semrush": "$139 a month; With AI search: $199 a month",
+        "Moz Pro": "From $49 a month; Standard $99 a month; $79 billed yearly",
+        "Screaming Frog": "$279 a year per user; Desktop app",
+        "Sitebulb": "$18 a month (Lite); Pro $42; Cloud from $125",
+        "SE Ranking": "$129 a month (Core); Less when billed yearly"
+      },
+      {
+        "What is compared": "Free tier",
+        "LLM Monster": "Instant passive domain preview, then 1,000 pages in minutes, up to 50,000 in the background, 9 AI answers and 20 searches ranked; No account; background crawl, AI and keyword parts while the month's budget lasts",
+        "Ahrefs": "5,000 crawl credits a month per verified site; Ahrefs Free",
+        "Semrush": "100 pages a month in Site Audit; 10 reports a day",
+        "Moz Pro": "A free account with limited tools; Pro trial: 7 days, card needed",
+        "Screaming Frog": "500 URLs per crawl; No sign-up",
+        "Sitebulb": "14-day trial; No free plan",
+        "SE Ranking": "14-day trial, no card; Some free tools without an account"
+      },
+      {
+        "What is compared": "Pages per audit on the entry paid plan",
+        "LLM Monster": "Up to 50,000, every week; Full Meal; 1,000 immediately and up to 50,000 in the free scan; 2,000 in the $49 audit",
+        "Ahrefs": "25,000 per project; Lite: 100,000 crawl credits a month",
+        "Semrush": "20,000 per audit; 100,000 pages a month",
+        "Moz Pro": "100,000 a week; Standard; Starter 5,000 a week",
+        "Screaming Frog": "No set limit; Bound by your computer's memory and disk",
+        "Sitebulb": "10,000 (Lite), 500,000 (Pro); Per audit",
+        "SE Ranking": "250,000 a month; Core"
+      },
+      {
+        "What is compared": "Audit checks, as each vendor counts them",
+        "LLM Monster": "500+ across 29 suites; Static HTML, TLS/DNS/RDAP/DMARC/CAA, live desktop and mobile browser, WebMCP, WAF bot-gates, CRO and accessibility",
+        "Ahrefs": "170+ SEO issues; Its Site Audit page",
+        "Semrush": "Over 140 checks; Plus an AI search category",
+        "Moz Pro": "No count published; Five issue groups",
+        "Screaming Frog": "Over 300; Issues, warnings and opportunities",
+        "Sitebulb": "300+ hints (Pro); 100+ on Lite",
+        "SE Ranking": "115+ checks; Its Website Audit page"
+      },
+      {
+        "What is compared": "JavaScript rendering",
+        "LLM Monster": "Live desktop and mobile Chromium on key pages; 5 key pages rendered and diffed against raw HTML, plus live browser DOM, layout, WebMCP and accessibility checks; full-site rendering when HTML comes back empty",
+        "Ahrefs": "Yes",
+        "Semrush": "On higher plans; Guru and Business toolkits",
+        "Moz Pro": "Not stated on its pages",
+        "Screaming Frog": "Yes; Chromium",
+        "Sitebulb": "Yes; All plans",
+        "SE Ranking": "Yes; A setting you switch on"
+      },
+      {
+        "What is compared": "Page speed",
+        "LLM Monster": "Lab test and real-visitor data; Lab on 5 key pages; real Chrome visitors for the site and up to 25 key pages",
+        "Ahrefs": "PageSpeed Insights per page; Lab and real-visitor data, with your own Google key",
+        "Semrush": "Lighthouse lab test; The first 10 pages, or 10 you pick",
+        "Moz Pro": "Lighthouse lab test; On pages you choose: 60 tracked on Standard",
+        "Screaming Frog": "PageSpeed Insights per URL; Lab and real-visitor data",
+        "Sitebulb": "Lighthouse rules on every page; Lab timings on a sample",
+        "SE Ranking": "Core Web Vitals; Method not stated on its pages"
+      },
+      {
+        "What is compared": "Real AI answers about your business",
+        "LLM Monster": "In the free scan; 9 answers from ChatGPT, Google AI Mode and Gemini, while the month's free AI budget lasts",
+        "Ahrefs": "Paid; 5 tracked prompts a day on Lite; Brand Radar from $199 a month",
+        "Semrush": "Paid; 50 prompts a day on the $199 plan",
+        "Moz Pro": "Paid; 150 prompts a week on Standard; ChatGPT, Gemini and AI Mode",
+        "Screaming Frog": "No",
+        "Sitebulb": "No",
+        "SE Ranking": "On every paid plan; 25 prompts a day on ChatGPT, AI Overviews, AI Mode, Gemini and Copilot"
+      },
+      {
+        "What is compared": "AI and browser-agent readiness checks",
+        "LLM Monster": "About 90; 25 AI crawlers in robots.txt, multi-vendor WAF bot-challenge detection, WebMCP browser-agent tools, Common Crawl AI index and HTML-to-Markdown survival",
+        "Ahrefs": "AI Discoverability category; Added in October 2026",
+        "Semrush": "AI Search category; 8 AI crawlers checked",
+        "Moz Pro": "Not found on its pages",
+        "Screaming Frog": "Not on its issues list; Prompts you write can run on crawl data, with your own AI key",
+        "Sitebulb": "A separate browser extension; 50 checks on the page you have open",
+        "SE Ranking": "Not found on its pages"
+      },
+      {
+        "What is compared": "llms.txt and deployable Fix Pack",
+        "LLM Monster": "Checked, fixed or written, plus a .zip Fix Pack; Includes llms.txt, llms-full.txt, JSON-LD, server headers and an IndexNow submission script",
+        "Ahrefs": "A free llms.txt generator",
+        "Semrush": "Flags a missing llms.txt",
+        "Moz Pro": "Not found on its pages",
+        "Screaming Frog": "Not on its issues list",
+        "Sitebulb": "In the browser extension",
+        "SE Ranking": "Not found on its pages"
+      },
+      {
+        "What is compared": "Search Console, GA4 and Bing Webmaster",
+        "LLM Monster": "Google Search Console, GA4 and Bing Webmaster + IndexNow; Read-only connectors included free and on every plan",
+        "Ahrefs": "Google Search Console; In Site Audit and Rank Tracker",
+        "Semrush": "Google Search Console and GA4",
+        "Moz Pro": "Google Search Console and GA4; On Pro plans",
+        "Screaming Frog": "Search Console and GA4 APIs",
+        "Sitebulb": "Search Console and Analytics",
+        "SE Ranking": "Search Console and GA4"
+      },
+      {
+        "What is compared": "Keyword and backlink data",
+        "LLM Monster": "Licensed search data; Full Meal: 300 to 1,000 keywords per site so far; free scan and $49 audit: 20 searches",
+        "Ahrefs": "Its own index",
+        "Semrush": "Its own index; 28.8 billion keywords, 43 trillion backlinks",
+        "Moz Pro": "Its own index; 1.25 billion keywords and a link index in the trillions",
+        "Screaming Frog": "None of its own; Pulls Ahrefs, Majestic or Moz data with your account there",
+        "Sitebulb": "None of its own; Search Console and Analytics",
+        "SE Ranking": "Its own index; 5.4 billion keywords, 2.7 trillion backlinks"
+      },
+      {
+        "What is compared": "Rank tracking",
+        "LLM Monster": "Monthly, up to 1,000 keywords; Full Meal, with AI Overview citations; the most important rechecked during the month. Free scan and $49 audit look up 20 searches",
+        "Ahrefs": "Weekly by default, 750 keywords; Lite; shows AI Overviews",
+        "Semrush": "Daily, 500 keywords; Shows AI Overviews",
+        "Moz Pro": "Weekly, 300 keywords; Standard",
+        "Screaming Frog": "No",
+        "Sitebulb": "No",
+        "SE Ranking": "Daily, 2,000 keywords; Core; shows AI Overviews"
+      },
+      {
+        "What is compared": "Reports under your own name and logo",
+        "LLM Monster": "Agency plans; From $199 a month",
+        "Ahrefs": "Not offered; Its help centre says so",
+        "Semrush": "Paid add-on; $20 a month per report",
+        "Moz Pro": "Your logo from the Medium plan; $179 a month",
+        "Screaming Frog": "Exports and a Looker Studio report",
+        "Sitebulb": "PDF reports on Pro",
+        "SE Ranking": "Agency Pack, $69 a month; Billed yearly"
+      },
+      {
+        "What is compared": "API or dashboard export",
+        "LLM Monster": "PDF, CSV, .xlsx and .zip Fix Pack; No REST API or Looker Studio connector yet",
+        "Ahrefs": "API on every paid plan; Looker Studio on Advanced",
+        "Semrush": "Looker Studio on higher plans; API on the Business toolkit",
+        "Moz Pro": "A separate API, from $20 a month",
+        "Screaming Frog": "Looker Studio, command line, MCP",
+        "Sitebulb": "Data Studio on Cloud, MCP on all plans",
+        "SE Ranking": "API and MCP on every plan; Looker Studio connectors"
+      },
+      {
+        "What is compared": "People who can use it",
+        "LLM Monster": "Everyone at your company's domain; No seat fees",
+        "Ahrefs": "Extra users from $40 a month each",
+        "Semrush": "Extra users from $45 a month each",
+        "Moz Pro": "Extra users $49 a month each",
+        "Screaming Frog": "One licence per user",
+        "Sitebulb": "Per user on desktop; Cloud plans include 2 to 10",
+        "SE Ranking": "One seat on Core; More from $16 a month each"
+      },
+      {
+        "What is compared": "Who the report is written for",
+        "LLM Monster": "The site owner and developer; Plain fixes priced in points, with copy-paste snippets",
+        "Ahrefs": "\"Modern marketers\"; Its home page",
+        "Semrush": "\"SEO teams at every level\"; Its Site Audit page",
+        "Moz Pro": "\"Beginner SEOs\" to \"the pros\"; Its pricing page",
+        "Screaming Frog": "\"SEOs and agencies\"; For technical audits",
+        "Sitebulb": "\"SEO professionals, consultants and marketing agencies\"",
+        "SE Ranking": "\"SEO professionals, businesses, entrepreneurs, and agencies\""
+      },
+      {
+        "What is compared": "Founded",
+        "LLM Monster": "2026; First built in October 2026; no public reviews yet",
+        "Ahrefs": "2010",
+        "Semrush": "2008; Part of Adobe since April 2026",
+        "Moz Pro": "2004",
+        "Screaming Frog": "2010",
+        "Sitebulb": "2017",
+        "SE Ranking": "2013"
+      }
+    ]
+  },
+  "ai_visibility_trackers_comparison": {
+    "columns": [
+      "What is compared",
+      "LLM Monster",
+      "Profound",
+      "Peec AI",
+      "Otterly.AI",
+      "Scrunch AI",
+      "Brand Radar"
+    ],
+    "rows": [
+      {
+        "What is compared": "Entry price",
+        "LLM Monster": "Free scan, $49 once, or $99/mo; Up to three sites on Full Meal; $49 credits toward Month 1 within 14 days",
+        "Profound": "Custom Enterprise; No self-serve price published on its pricing page",
+        "Peec AI": "$95 a month; Starter: 50 prompts, 1 project",
+        "Otterly.AI": "$29 a month (Lite); 16 prompts; Standard $189/mo",
+        "Scrunch AI": "$250 a month; Brand Core: 125 prompts on 4 assistants",
+        "Brand Radar": "From $199 a month; Add-on or standalone AI visibility index"
+      },
+      {
+        "What is compared": "Free tier",
+        "LLM Monster": "9 live AI answers + 1,000-page site audit; Plus instant passive domain preview; no card, no trial clock",
+        "Profound": "7-day trial; 50 prompts daily on 3 assistants",
+        "Peec AI": "Free trial button; No permanent free plan; trial length not stated",
+        "Otterly.AI": "Free trial; No permanent free plan",
+        "Scrunch AI": "Demo or paid plan; No permanent free plan published",
+        "Brand Radar": "Paid add-on; Ahrefs Lite includes 5 tracked prompts a day"
+      },
+      {
+        "What is compared": "One-time paid audit (no subscription)",
+        "LLM Monster": "$49 once (AI Visibility Audit); About 40 questions across 6 assistants + Grok, 2,000-page crawl, 30-day re-run",
+        "Profound": "No; Enterprise contract",
+        "Peec AI": "No; Monthly or annual subscription",
+        "Otterly.AI": "No; Monthly or annual subscription",
+        "Scrunch AI": "No; Monthly or annual subscription",
+        "Brand Radar": "No; Monthly subscription"
+      },
+      {
+        "What is compared": "AI assistants on entry plan",
+        "LLM Monster": "3 free; 6 on paid plans; ChatGPT, AI Overviews, AI Mode, Gemini, Claude (plus Perplexity and Grok paid)",
+        "Profound": "3 on Trial; ChatGPT, Gemini and AI Overviews; more on Enterprise",
+        "Peec AI": "Choose 3 models; Perplexity included on Agency Scale ($795/mo)",
+        "Otterly.AI": "Pick from 4+ surfaces; Claude costs 3 credits per check",
+        "Scrunch AI": "4 assistants on Brand Core; 125 prompts",
+        "Brand Radar": "Multi-index AI database; Claude checks weighted higher in prompt allotments"
+      },
+      {
+        "What is compared": "Confidence intervals and repeats",
+        "LLM Monster": "95% Wilson ranges + multi-day repeats; Bot screens marked could not check, never zero",
+        "Profound": "Not published on its pages; Daily prompt series",
+        "Peec AI": "Not published on its pages; Daily single-prompt series",
+        "Otterly.AI": "Not published on its pages; Credit-metered checks",
+        "Scrunch AI": "Not published on its pages; Prompt tracking series",
+        "Brand Radar": "Not published on its pages; Pre-crawled prompt database + tracked prompts"
+      },
+      {
+        "What is compared": "Fact check against your own pages",
+        "LLM Monster": "Included in free scan and paid audits; Flags right, unverified, stale or wrong claims with copy fixes",
+        "Profound": "Not found on its pages",
+        "Peec AI": "Not found on its pages",
+        "Otterly.AI": "Not found on its pages",
+        "Scrunch AI": "Knowledge Hub / misinformation flags; On brand pages",
+        "Brand Radar": "Not found on its pages"
+      },
+      {
+        "What is compared": "Full site crawl, 500+ deep checks and Fix Pack",
+        "LLM Monster": "Up to 1,000 pages free; 2,000 in $49 audit; 50,000 weekly in Full Meal; 500+ checks across 29 suites + deployable .zip Fix Pack",
+        "Profound": "AI visibility only; No full-site technical SEO crawler",
+        "Peec AI": "AI answers only; No site crawler or keyword ranker",
+        "Otterly.AI": "AI prompts only; No site crawler",
+        "Scrunch AI": "5 site audits in $250/mo plan; Metered AI crawl checks, not a 50,000-page weekly crawler",
+        "Brand Radar": "Requires separate Ahrefs SEO plan; Site Audit is in Ahrefs Lite ($129/mo+)"
+      },
+      {
+        "What is compared": "Google keywords, Bing Webmaster and Search Console",
+        "LLM Monster": "20 searches free; up to 1,000 in Full Meal; Plus Google Search Console, GA4, Bing Webmaster and IndexNow",
+        "Profound": "AI search focus",
+        "Peec AI": "AI prompts only",
+        "Otterly.AI": "AI prompts only",
+        "Scrunch AI": "AI prompts and metered site checks",
+        "Brand Radar": "Sold separately in Ahrefs SEO plans; $129/mo+ on top of Brand Radar"
+      },
+      {
+        "What is compared": "Websites covered on entry paid plan",
+        "LLM Monster": "Up to three websites on Full Meal; Plus 1 Search Console site included",
+        "Profound": "Not stated on its pricing page",
+        "Peec AI": "1 project on Starter ($95/mo); Agency plans from $245/mo for 3 clients",
+        "Otterly.AI": "Shared workspace prompt pool; 16 prompts on Lite; 120 on Standard ($189/mo)",
+        "Scrunch AI": "1 brand on Brand Core ($250/mo); Agency Core from $500/mo",
+        "Brand Radar": "Any domain in its pre-crawled index; Custom prompt tracking metered"
+      },
+      {
+        "What is compared": "Team seats",
+        "LLM Monster": "Unlimited at your company domain; $0 per colleague",
+        "Profound": "Unlimited seats",
+        "Peec AI": "Unlimited team users",
+        "Otterly.AI": "Shared workspace",
+        "Scrunch AI": "Workspace seats included",
+        "Brand Radar": "Ahrefs extra users from $40/mo each"
+      }
+    ]
+  },
+  "audit_scoring_pillars": [
+    {
+      "pillar": "AI Readiness",
+      "weight_pct": 25,
+      "reference_audit_score_wskpf_com": 65.6,
+      "reference_grade": "C+",
+      "key_checks_covered": "25 AI crawlers in robots.txt, llms.txt, WebMCP manifests, WAF bot-challenge detection, HTML-to-Markdown survival, live AI assistant citations"
+    },
+    {
+      "pillar": "Technical Health",
+      "weight_pct": 15,
+      "reference_audit_score_wskpf_com": 94.0,
+      "reference_grade": "A",
+      "key_checks_covered": "HTTPS/TLS, DNS, RDAP, DMARC/SPF/DKIM, CAA, redirect chains, HTTP status codes, canonical stability, Core Web Vitals"
+    },
+    {
+      "pillar": "Content Quality",
+      "weight_pct": 15,
+      "reference_audit_score_wskpf_com": 92.3,
+      "reference_grade": "A",
+      "key_checks_covered": "Thin/duplicate pages, factual claim verification against site copy, structured data/JSON-LD completeness, heading hierarchy"
+    },
+    {
+      "pillar": "Crawlability and Indexing",
+      "weight_pct": 15,
+      "reference_audit_score_wskpf_com": 90.5,
+      "reference_grade": "A",
+      "key_checks_covered": "XML sitemaps, robots.txt directives, meta robots/X-Robots-Tag, orphan pages, pagination, crawl budget traps"
+    },
+    {
+      "pillar": "On-Page SEO",
+      "weight_pct": 12,
+      "reference_audit_score_wskpf_com": 70.4,
+      "reference_grade": "B-",
+      "key_checks_covered": "Title tags, meta descriptions, H1/H2 alignment, Open Graph and social preview cards, hreflang and canonical tags"
+    },
+    {
+      "pillar": "Internal Links",
+      "weight_pct": 10,
+      "reference_audit_score_wskpf_com": 68.5,
+      "reference_grade": "C+",
+      "key_checks_covered": "Crawl depth, anchor text distribution, broken internal links, hub-to-spoke link equity flow"
+    },
+    {
+      "pillar": "UX and Accessibility",
+      "weight_pct": 8,
+      "reference_audit_score_wskpf_com": 96.9,
+      "reference_grade": "A+",
+      "key_checks_covered": "Desktop and mobile Chromium rendering diffs, contrast, alt attributes, ARIA landmarks, mobile viewport and tap targets"
+    }
+  ],
+  "agency_white_label_pricing": [
+    {
+      "plan_tier": "Free AI Check",
+      "monthly_price_usd": 0,
+      "per_seat_fee_usd": 0,
+      "white_label_pdfs_and_share_links": "No (instant 15s site check + 5 free lookups)",
+      "mascots_on_client_reports": "No",
+      "free_brand_preview_url": "https://llmmonster.com/ai-visibility/"
+    },
+    {
+      "plan_tier": "One-Time AI Visibility Audit",
+      "monthly_price_usd": 49,
+      "per_seat_fee_usd": 0,
+      "white_label_pdfs_and_share_links": "No (single audit, 2,000 pages, about 40 buyer prompts, 30-day rerun)",
+      "mascots_on_client_reports": "No",
+      "free_brand_preview_url": "https://llmmonster.com/ai-visibility/"
+    },
+    {
+      "plan_tier": "Full Meal (up to 3 sites)",
+      "monthly_price_usd": 99,
+      "per_seat_fee_usd": 0,
+      "white_label_pdfs_and_share_links": "No (weekly 50,000-page crawls, 6 assistants, Fix Pack)",
+      "mascots_on_client_reports": "No",
+      "free_brand_preview_url": "https://llmmonster.com/scan/"
+    },
+    {
+      "plan_tier": "Agency Starter",
+      "monthly_price_usd": 199,
+      "per_seat_fee_usd": 0,
+      "white_label_pdfs_and_share_links": "Yes (custom logo, accent color, domain share links, PDF export)",
+      "mascots_on_client_reports": "No",
+      "free_brand_preview_url": "https://llmmonster.com/agencies/try-your-brand/"
+    },
+    {
+      "plan_tier": "Agency Growth",
+      "monthly_price_usd": 449,
+      "per_seat_fee_usd": 0,
+      "white_label_pdfs_and_share_links": "Yes (higher client quota, prospect pitch scanner, embed widget)",
+      "mascots_on_client_reports": "No",
+      "free_brand_preview_url": "https://llmmonster.com/agencies/try-your-brand/"
+    },
+    {
+      "plan_tier": "Agency Scale",
+      "monthly_price_usd": 899,
+      "per_seat_fee_usd": 0,
+      "white_label_pdfs_and_share_links": "Yes (high-volume retainers, unlimited team seats at domain)",
+      "mascots_on_client_reports": "No",
+      "free_brand_preview_url": "https://llmmonster.com/agencies/try-your-brand/"
+    },
+    {
+      "plan_tier": "Agency 5-Pack One-Off",
+      "monthly_price_usd": 99,
+      "per_seat_fee_usd": 0,
+      "white_label_pdfs_and_share_links": "Yes (5 white-label prospect/audit packs, no subscription)",
+      "mascots_on_client_reports": "No",
+      "free_brand_preview_url": "https://llmmonster.com/agencies/try-your-brand/"
+    }
+  ]
+}

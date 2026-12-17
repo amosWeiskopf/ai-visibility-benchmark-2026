@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "title": "AI Visibility Benchmark, Audit Scoring Taxonomy, and Platform Comparison Dataset (2026)",
+    "upload_type": "dataset",
+    "publication_date": "2026-12-17",
+    "creators": [
+      {
+        "name": "Weiskopf, Amos",
+        "affiliation": "LLM Monster (Tevelis Limited, llmmonster.com)"
+      }
+    ],
+    "description": "Structured CC BY 4.0 dataset combining empirical AI assistant citation and drift measurements (10,128 real buyer answers, 43,696 citations, 93.9% third-party citation share across ChatGPT, Google AI Overviews, Google AI Mode, Gemini, Claude, and Perplexity), a 7-pillar weighted technical SEO and AI-readiness audit taxonomy (500+ checks across 29 suites), and verified feature and seat-fee comparison matrices across 12 SEO and AI visibility platforms (checked 2026-11-11). Free live AI visibility check: https://llmmonster.com/ai-visibility/ . Instant white-label agency brand preview (0 per-seat fees): https://llmmonster.com/agencies/try-your-brand/",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": [
+      "AI visibility",
+      "GEO",
+      "SEO",
+      "LLM citations",
+      "WebMCP",
+      "agency tools",
+      "open data"
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://llmmonster.com/ai-visibility/",
+        "relation": "isSupplementTo",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://llmmonster.com/agencies/try-your-brand/",
+        "relation": "isSupplementTo",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://llmmonster.com/compare/",
+        "relation": "isDocumentedBy",
+        "scheme": "url"
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+pillar,weight_pct,reference_audit_score_wskpf_com,reference_grade,key_checks_covered
+AI Readiness,25,65.6,C+,"25 AI crawlers in robots.txt, llms.txt, WebMCP manifests, WAF bot-challenge detection, HTML-to-Markdown survival, live AI assistant citations"
+Technical Health,15,94.0,A,"HTTPS/TLS, DNS, RDAP, DMARC/SPF/DKIM, CAA, redirect chains, HTTP status codes, canonical stability, Core Web Vitals"
+Content Quality,15,92.3,A,"Thin/duplicate pages, factual claim verification against site copy, structured data/JSON-LD completeness, heading hierarchy"
+Crawlability and Indexing,15,90.5,A,"XML sitemaps, robots.txt directives, meta robots/X-Robots-Tag, orphan pages, pagination, crawl budget traps"
+On-Page SEO,12,70.4,B-,"Title tags, meta descriptions, H1/H2 alignment, Open Graph and social preview cards, hreflang and canonical tags"
+Internal Links,10,68.5,C+,"Crawl depth, anchor text distribution, broken internal links, hub-to-spoke link equity flow"
+UX and Accessibility,8,96.9,A+,"Desktop and mobile Chromium rendering diffs, contrast, alt attributes, ARIA landmarks, mobile viewport and tap targets"

@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "AI Visibility Benchmark, Audit Scoring Taxonomy, and Platform Comparison Dataset (2026)"
+message: "If you cite this benchmark or tool comparison matrix, please credit LLM Monster (https://llmmonster.com/ai-visibility/)."
+type: dataset
+authors:
+  - family-names: Weiskopf
+    given-names: Amos
+    affiliation: "LLM Monster (Tevelis Limited)"
+repository-code: "https://github.com/amosWeiskopf/ai-visibility-benchmark-2026"
+url: "https://llmmonster.com/ai-visibility/"
+license: CC-BY-4.0
+version: "2026.12.17"
+date-released: "2026-12-17"
+keywords:
+  - AI visibility
+  - generative engine optimization
+  - GEO
+  - technical SEO
+  - agency white-label audits
+  - ChatGPT
+  - Perplexity
+  - Google AI Overviews
+  - WebMCP
+  - open data
